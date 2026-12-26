@@ -1,0 +1,24 @@
+{
+  "name": "aroona-virtual-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:api": "npm run start:dev --workspace=apps/api",
+    "build:web": "npm run build --workspace=apps/web",
+    "build:api": "npm run build --workspace=apps/api",
+    "ingest": "node scripts/ingest.js",
+    "update-prompt": "node scripts/update-chat-prompt.js",
+    "diagnose": "node scripts/diagnose-rag.js"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "dotenv": "^16.4.5",
+    "pg": "^8.12.0"
+  }
+}

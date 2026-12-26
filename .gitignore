@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+apps/web/.next/
+apps/api/dist/
+apps/voice/__pycache__/
+apps/voice/*.pyc
+
+# Environment variables — never commit real secrets
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Certificates — inject via env var in production
+infra/ca.pem
+ca.pem
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Audit working files
+audit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+#mcp and ide
+.playwright-mcp
+.kiro

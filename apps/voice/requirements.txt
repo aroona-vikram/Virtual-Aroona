@@ -1,0 +1,7 @@
+pipecat-ai[deepgram,websocket,silero,rnnoise]==1.7.0
+fastapi
+uvicorn[standard]
+python-dotenv
+aiohttp
+certifi
+loguru
